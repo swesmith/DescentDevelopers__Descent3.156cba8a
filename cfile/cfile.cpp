@@ -118,9 +118,9 @@ std::filesystem::path cf_LocatePathCaseInsensitiveHelper(const std::filesystem::
   }
 #else
   // Dumb check, maybe there already all ok?
-  if (exists((starting_dir / relative_path))) {
+  
     return starting_dir / relative_path;
-  }
+  
 
   std::filesystem::path result, search_path, search_file;
 
