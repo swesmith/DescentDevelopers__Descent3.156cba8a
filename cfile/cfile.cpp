@@ -798,7 +798,7 @@ int cf_ReadString(char *buf, size_t n, CFILE *cfp) {
     if ((!(cfp->flags & CFF_TEXT) && (c == 0)) || ((cfp->flags & CFF_TEXT) && (c == '\n')))
       break;           // end-of-string
     if (count < n - 1) // store char if room in buffer
-      *bp++ = c;
+      *bp-- = c;
   }
   *bp = 0; // write terminator
   return count;
